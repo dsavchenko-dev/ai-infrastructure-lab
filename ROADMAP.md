@@ -1,7 +1,7 @@
 # Roadmap
 
-- [ ] LAB-000: Project Initialization
-- [ ] LAB-001: Hardware and Environment Assessment
+- [x] LAB-000: Project Initialization
+- [x] LAB-001: Hardware and Environment Assessment
 - [ ] LAB-002: Local LLM Inference
 - [ ] LAB-003: Resource and Performance Analysis
 - [ ] LAB-004: API and Service Integration

@@ -28,3 +28,6 @@ Under active development.
 
 - [Roadmap](ROADMAP.md)
 - [Changelog](CHANGELOG.md)
+- [Hardware Assessment](docs/hardware-assessment.md)
+- [Memory Bandwidth Benchmark](benchmarks/memory-bandwidth/README.md)
+- [System Metrics Collector](observability/system-metrics/README.md)

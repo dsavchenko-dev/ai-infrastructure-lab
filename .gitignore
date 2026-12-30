@@ -32,3 +32,10 @@ venv/
 *.tfstate
 *.tfstate.*
 *.tfvars
+
+# STREAM benchmark artifacts
+/benchmarks/memory-bandwidth/stream
+/benchmarks/memory-bandwidth/stream.c
+
+# Local system telemetry
+/observability/system-metrics/logs/
