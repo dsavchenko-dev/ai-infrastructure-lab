@@ -12,6 +12,26 @@ LOG_DIR="$BASE_DIR/logs"
 mkdir -p "$LOG_DIR"
 
 LOG_FILE="$LOG_DIR/metrics-$(date +%Y%m%d-%H%M%S).log"
+MAX_LOG_BYTES=$((10 * 1024 * 1024))
+MAX_LOG_FILES=20
+
+rotate_logs() {
+    if [[ -f "$LOG_FILE" ]] &&
+       (( $(stat -c %s "$LOG_FILE") >= MAX_LOG_BYTES )); then
+        LOG_FILE="$LOG_DIR/metrics-$(date +%Y%m%d-%H%M%S).log"
+        echo "Rotated log: $LOG_FILE"
+    fi
+
+    local -a files
+    mapfile -t files < <(
+        find "$LOG_DIR" -maxdepth 1 -type f \
+            -name 'metrics-*.log' | sort -r
+    )
+
+    if (( ${#files[@]} > MAX_LOG_FILES )); then
+        rm -- "${files[@]:MAX_LOG_FILES}"
+    fi
+}
 
 trap 'echo "Collector stopped."; exit 0' INT TERM
 
@@ -52,5 +72,6 @@ while true; do
         echo
     } >> "$LOG_FILE" 2>&1
 
+    rotate_logs
     sleep "$INTERVAL"
 done

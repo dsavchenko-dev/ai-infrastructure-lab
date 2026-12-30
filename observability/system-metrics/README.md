@@ -90,3 +90,32 @@ Controlled benchmark results are retained for analysis.
 - Grafana dashboards
 - Alerting and incident correlation
 - Collector overhead assessment
+## Systemd User Service
+
+The collector runs as a non-root systemd user service.
+
+- Sampling interval: 2 seconds.
+- Automatic startup with the user session.
+- Automatic restart on failure.
+- Reduced CPU scheduling priority (Nice=10).
+- Log rotation threshold: 10 MiB.
+- Maximum retained log files: 20.
+- Approximate storage budget: 200 MiB.
+
+### Validation
+
+- Bash syntax validation: passed.
+- Systemd service startup and restart: passed.
+- Continuous metrics collection: passed.
+- Isolated log rotation test: passed.
+- Test rotation threshold: 4 KiB.
+- Test retention limit: 3 files.
+- Final retained files: 3.
+
+### Limitations
+
+- Log size may exceed the rotation threshold by one sample.
+- Recent buffered writes may be lost during a hard freeze.
+- Collector overhead has not been fully benchmarked.
+- The root cause of battery-related system freezes
+  remains unknown.

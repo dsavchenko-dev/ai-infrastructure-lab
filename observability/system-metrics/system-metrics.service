@@ -1,0 +1,13 @@
+[Unit]
+Description=AI Infrastructure Lab System Metrics Collector
+
+[Service]
+Type=simple
+ExecStart=%h/ai-infrastructure-lab/observability/system-metrics/collect.sh 2
+Restart=on-failure
+RestartSec=5
+Nice=10
+TimeoutStopSec=10
+
+[Install]
+WantedBy=default.target
