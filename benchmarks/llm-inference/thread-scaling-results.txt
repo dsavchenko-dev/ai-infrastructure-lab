@@ -1,0 +1,44 @@
+
+=== CPU THREADS: 1 ===
+Warm-up...
+Run 1: 16.08 tokens/s | 128 tokens | 8.03 s
+Run 2: 16.43 tokens/s | 128 tokens | 7.86 s
+Run 3: 16.38 tokens/s | 128 tokens | 7.88 s
+Median: 16.38 tokens/s
+
+=== CPU THREADS: 2 ===
+Warm-up...
+Run 1: 24.97 tokens/s | 128 tokens | 5.17 s
+Run 2: 25.18 tokens/s | 128 tokens | 5.13 s
+Run 3: 25.23 tokens/s | 128 tokens | 5.12 s
+Median: 25.18 tokens/s
+
+=== CPU THREADS: 4 ===
+Warm-up...
+Run 1: 34.54 tokens/s | 128 tokens | 3.74 s
+Run 2: 33.43 tokens/s | 128 tokens | 3.87 s
+Run 3: 32.64 tokens/s | 128 tokens | 3.96 s
+Median: 33.43 tokens/s
+
+=== CPU THREADS: 8 ===
+Warm-up...
+Run 1: 31.11 tokens/s | 128 tokens | 4.16 s
+Run 2: 31.03 tokens/s | 128 tokens | 4.17 s
+Run 3: 30.45 tokens/s | 128 tokens | 4.25 s
+Median: 31.03 tokens/s
+
+=== CPU THREADS: 16 ===
+Warm-up...
+Run 1: 18.11 tokens/s | 128 tokens | 7.14 s
+Run 2: 16.58 tokens/s | 128 tokens | 7.78 s
+Run 3: 12.65 tokens/s | 128 tokens | 10.18 s
+Median: 16.58 tokens/s
+
+=== SUMMARY ===
+ 1 threads | median:  16.38 tokens/s
+ 2 threads | median:  25.18 tokens/s
+ 4 threads | median:  33.43 tokens/s
+ 8 threads | median:  31.03 tokens/s
+16 threads | median:  16.58 tokens/s
+
+Results saved to thread-scaling-results.csv

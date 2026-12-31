@@ -2,7 +2,7 @@
 
 - [x] LAB-000: Project Initialization
 - [x] LAB-001: Hardware and Environment Assessment
-- [ ] LAB-002: Local LLM Inference
+- [x] LAB-002: Local LLM Inference
 - [ ] LAB-003: Resource and Performance Analysis
 - [ ] LAB-004: API and Service Integration
 - [ ] LAB-005: Inference Optimization

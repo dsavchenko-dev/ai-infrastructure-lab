@@ -1,0 +1,2 @@
+threads,generated_tokens,cached_tokens,load_seconds,decode_seconds,client_seconds,tokens_per_second,run
+4,128,45,0.00099418,4.297184,4.34511637300011,29.786948848362094,1
